@@ -7,6 +7,8 @@ Portfólio pessoal e acadêmico desenvolvido para a **Atividade 7 — GitHub Pag
 ```text
 LorranDC.github.io/
 ├── index.html      # Página principal do portfólio
+├── css/
+│   └── style.css   # Estilos visuais responsivos
 └── README.md       # Documentação do repositório
 ```
 
