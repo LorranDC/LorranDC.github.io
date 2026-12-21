@@ -1,6 +1,6 @@
 # LorranDC.github.io — Portfólio na Web
 
-Portfólio pessoal e acadêmico desenvolvido para a **Atividade 7 — GitHub Pages** do curso *Fundamentos de Git e GitHub* (CEFET-MG).
+Portfólio pessoal e acadêmico desenvolvido para a **Atividade 7 — GitHub Pages** do curso *Fundamentos de Git e GitHub* (UFCI-MG).
 
 ## Estrutura do Repositório
 
